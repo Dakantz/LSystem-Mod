@@ -1,6 +1,6 @@
-package at.tugraz.lsysmode.lsysvar;
+package at.tugraz.lsystem.lsysvar;
 
-import at.tugraz.lsysmode.LSysFractals;
+import at.tugraz.lsystem.LSysFractals;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Vec3i;

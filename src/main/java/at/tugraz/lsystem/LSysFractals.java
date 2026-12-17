@@ -1,14 +1,10 @@
-package at.tugraz.lsysmode;
+package at.tugraz.lsystem;
 
-import at.tugraz.lsysmode.lsysvar.LSysVarBlock;
-import at.tugraz.lsysmode.lsysvar.LSysVarBlockEntity;
-import at.tugraz.lsysmode.lsysvar.LSysVarBlockEntityRender;
-import at.tugraz.lsysmode.lsysvar.LSysVarRegistry;
+import at.tugraz.lsystem.lsysvar.LSysVarBlock;
+import at.tugraz.lsystem.lsysvar.LSysVarBlockEntity;
+import at.tugraz.lsystem.lsysvar.LSysVarRegistry;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -39,8 +35,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
-import static at.tugraz.lsysmode.lsysvar.LSysVarRegistry.*;
-import static net.neoforged.neoforge.internal.versions.neoforge.NeoForgeVersion.MOD_ID;
+import static at.tugraz.lsystem.lsysvar.LSysVarRegistry.*;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(LSysFractals.MODID)
@@ -75,16 +70,15 @@ public class LSysFractals {
         LSysVarRegistry.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
-        // Note that this is necessary if and only if we want *this* class (LSysFractals) to respond directly to events.
+        // Note that this is necessary if and only if we want *this* class (Lsystem) to respond directly to events.
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
 
-        modEventBus.register(EventHandler.class);
     }
 
 

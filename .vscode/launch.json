@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - lsysfractals-template-1.21.8",
+        "order": 0
+      },
+      "projectName": "lsysfractals-template-1.21.8",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dlsysfractals%%/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - lsysfractals-template-1.21.8",
+        "order": 1
+      },
+      "projectName": "lsysfractals-template-1.21.8",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dlsysfractals%%/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - lsysfractals-template-1.21.8",
+        "order": 2
+      },
+      "projectName": "lsysfractals-template-1.21.8",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dlsysfractals%%/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - lsysfractals-template-1.21.8",
+        "order": 3
+      },
+      "projectName": "lsysfractals-template-1.21.8",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dlsysfractals%%/Users/benedikt/tugraz/cgv/oop2/2025/christmas-lecture/lsysfractals-template-1.21.8/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

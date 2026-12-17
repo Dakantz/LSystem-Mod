@@ -1,4 +1,4 @@
-package at.tugraz.lsysmode.lsysvar;
+package at.tugraz.lsystem.lsysvar;
 
 import net.minecraft.world.item.Item;
 
